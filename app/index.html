@@ -1,0 +1,503 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Silva's Pizza – Cardápio</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Work+Sans:wght@400;500;600;700&display=swap"
+    />
+    <style>
+      body {
+        margin: 0;
+      }
+      a {
+        color: inherit;
+      }
+      a:hover {
+        opacity: 0.82;
+      }
+      .item {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        padding: 20px 0;
+        border-bottom: 1px solid #e4d9cc;
+      }
+      .linha {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 16px;
+      }
+      .linha h4 {
+        margin: 0;
+        font-size: 19px;
+        font-weight: 700;
+      }
+      .preco {
+        font-weight: 700;
+        font-size: 18px;
+        color: #a8231b;
+        white-space: nowrap;
+      }
+      .item p {
+        margin: 0;
+        font-size: 15px;
+        line-height: 1.5;
+        color: #5c4f46;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      style="
+        font-family: &quot;Work Sans&quot;, system-ui, sans-serif;
+        background: #fffaf3;
+        color: #221a15;
+      "
+    >
+      <header style="background: #a8231b; color: #fffaf3">
+        <nav
+          style="
+            max-width: 1120px;
+            margin: 0 auto;
+            padding: 16px 24px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+          "
+        >
+          <span
+            style="
+              font-family: &quot;Alfa Slab One&quot;, serif;
+              font-size: 26px;
+            "
+            >Silva's Pizza</span
+          >
+          <div
+            style="
+              display: flex;
+              flex-wrap: wrap;
+              gap: 4px 28px;
+              font-weight: 600;
+            "
+          >
+            <a href="#salgadas" style="text-decoration: none; padding: 12px 0"
+              >Salgadas</a
+            >
+            <a href="#doces" style="text-decoration: none; padding: 12px 0"
+              >Doces</a
+            >
+            <a href="#bebidas" style="text-decoration: none; padding: 12px 0"
+              >Bebidas</a
+            >
+            <a href="#contato" style="text-decoration: none; padding: 12px 0"
+              >Contato</a
+            >
+          </div>
+        </nav>
+        <div
+          style="
+            max-width: 1120px;
+            margin: 0 auto;
+            padding: 48px 24px 72px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 48px;
+          "
+        >
+          <div
+            style="
+              flex: 1 1 320px;
+              min-width: 0;
+              display: flex;
+              flex-direction: column;
+              align-items: flex-start;
+              gap: 24px;
+            "
+          >
+            <h1
+              style="
+                margin: 0;
+                font-family: &quot;Alfa Slab One&quot;, serif;
+                font-weight: 400;
+                font-size: clamp(44px, 7vw, 82px);
+                line-height: 1.05;
+              "
+            >
+              Pizza de família, saída do forno.
+            </h1>
+            <p
+              style="
+                margin: 0;
+                font-size: 20px;
+                line-height: 1.5;
+                max-width: 460px;
+              "
+            >
+              Massa de fermentação lenta, molho de tomate da casa e recheio
+              caprichado até a borda.
+            </p>
+            <div style="display: flex; flex-wrap: wrap; gap: 12px">
+              <a
+                href="#salgadas"
+                style="
+                  background: #fffaf3;
+                  color: #8c1c15;
+                  text-decoration: none;
+                  font-weight: 700;
+                  padding: 16px 28px;
+                  border-radius: 999px;
+                "
+                >Ver cardápio</a
+              >
+              <a
+                href="#contato"
+                style="
+                  border: 2px solid #fffaf3;
+                  text-decoration: none;
+                  font-weight: 700;
+                  padding: 14px 28px;
+                  border-radius: 999px;
+                "
+                >Fazer pedido</a
+              >
+            </div>
+          </div>
+          <div
+            style="
+              flex: 1 1 300px;
+              min-width: 0;
+              display: flex;
+              justify-content: center;
+            "
+          >
+            <svg
+              viewBox="0 0 400 400"
+              role="img"
+              aria-label="Ilustração de uma pizza com calabresa, manjericão e azeitonas"
+              style="width: 100%; max-width: 440px; height: auto"
+            >
+              <circle cx="200" cy="200" r="190" fill="#d9933f"></circle>
+              <circle cx="200" cy="200" r="164" fill="#c23a22"></circle>
+              <circle cx="200" cy="200" r="152" fill="#f6c85f"></circle>
+              <g fill="#b32d1f" stroke="#8c1c15" stroke-width="4">
+                <circle cx="140" cy="120" r="28"></circle>
+                <circle cx="258" cy="112" r="28"></circle>
+                <circle cx="300" cy="212" r="28"></circle>
+                <circle cx="102" cy="228" r="28"></circle>
+                <circle cx="190" cy="204" r="28"></circle>
+                <circle cx="162" cy="298" r="28"></circle>
+                <circle cx="262" cy="290" r="28"></circle>
+              </g>
+              <g fill="#2f6b34">
+                <ellipse
+                  cx="204"
+                  cy="135"
+                  rx="24"
+                  ry="12"
+                  transform="rotate(-30 204 135)"
+                ></ellipse>
+                <ellipse
+                  cx="135"
+                  cy="180"
+                  rx="24"
+                  ry="12"
+                  transform="rotate(40 135 180)"
+                ></ellipse>
+                <ellipse
+                  cx="248"
+                  cy="232"
+                  rx="24"
+                  ry="12"
+                  transform="rotate(25 248 232)"
+                ></ellipse>
+                <ellipse
+                  cx="210"
+                  cy="322"
+                  rx="24"
+                  ry="12"
+                  transform="rotate(-15 210 322)"
+                ></ellipse>
+              </g>
+              <g fill="none" stroke="#221a15" stroke-width="7">
+                <circle cx="245" cy="170" r="9"></circle>
+                <circle cx="135" cy="258" r="9"></circle>
+                <circle cx="312" cy="160" r="9"></circle>
+                <circle cx="92" cy="165" r="9"></circle>
+                <circle cx="215" cy="262" r="9"></circle>
+              </g>
+              <g stroke="#d9933f" stroke-width="3">
+                <path
+                  d="M200 48 L200 352 M68 124 L332 276 M68 276 L332 124"
+                ></path>
+              </g>
+            </svg>
+          </div>
+        </div>
+      </header>
+
+      <main style="max-width: 1120px; margin: 0 auto; padding: 0 24px">
+        <section id="salgadas" style="padding-top: 72px">
+          <h2
+            style="
+              margin: 0 0 8px;
+              font-family: &quot;Alfa Slab One&quot;, serif;
+              font-weight: 400;
+              font-size: 42px;
+            "
+          >
+            Pizzas salgadas
+          </h2>
+          <p style="margin: 0 0 16px; color: #5c4f46">
+            Média (6 fatias) · Grande (8 fatias). Preços: média / grande.
+          </p>
+          <div
+            style="
+              display: grid;
+              grid-template-columns: repeat(
+                auto-fit,
+                minmax(min(100%, 420px), 1fr)
+              );
+              column-gap: 56px;
+            "
+          >
+            <article class="item">
+              <div class="linha">
+                <h4>Muçarela</h4>
+                <span class="preco">R$ 39 / 49</span>
+              </div>
+              <p>Molho de tomate, muçarela, tomate e orégano.</p>
+            </article>
+            <article class="item">
+              <div class="linha">
+                <h4>Calabresa</h4>
+                <span class="preco">R$ 42 / 52</span>
+              </div>
+              <p>Muçarela, calabresa fatiada, cebola e azeitonas.</p>
+            </article>
+            <article class="item">
+              <div class="linha">
+                <h4>Margherita</h4>
+                <span class="preco">R$ 44 / 54</span>
+              </div>
+              <p>Muçarela de búfala, tomate, manjericão fresco e azeite.</p>
+            </article>
+            <article class="item">
+              <div class="linha">
+                <h4>Frango com catupiry</h4>
+                <span class="preco">R$ 46 / 58</span>
+              </div>
+              <p>Frango desfiado temperado, catupiry e milho.</p>
+            </article>
+            <article class="item">
+              <div class="linha">
+                <h4>Portuguesa</h4>
+                <span class="preco">R$ 47 / 59</span>
+              </div>
+              <p>Muçarela, presunto, ovo, cebola, ervilha e azeitonas.</p>
+            </article>
+            <article class="item">
+              <div class="linha">
+                <h4>Quatro queijos</h4>
+                <span class="preco">R$ 49 / 62</span>
+              </div>
+              <p>Muçarela, provolone, parmesão e gorgonzola.</p>
+            </article>
+            <article class="item">
+              <div class="linha">
+                <h4>Vegetariana</h4>
+                <span class="preco">R$ 45 / 56</span>
+              </div>
+              <p>
+                Muçarela, pimentão, champignon, cebola roxa, tomate e azeitonas.
+              </p>
+            </article>
+            <article
+              class="item"
+              style="
+                background: #fbe9c6;
+                border-radius: 14px;
+                padding: 20px;
+                margin-top: 12px;
+                border-bottom: 0;
+              "
+            >
+              <div class="linha">
+                <h4>Silva's Especial</h4>
+                <span class="preco">R$ 54 / 68</span>
+              </div>
+              <p>
+                <strong>A da casa:</strong> muçarela, calabresa, bacon,
+                catupiry, cebola caramelizada e pimenta biquinho.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section id="doces" style="padding-top: 72px">
+          <h2
+            style="
+              margin: 0 0 16px;
+              font-family: &quot;Alfa Slab One&quot;, serif;
+              font-weight: 400;
+              font-size: 42px;
+            "
+          >
+            Pizzas doces
+          </h2>
+          <div
+            style="
+              display: grid;
+              grid-template-columns: repeat(
+                auto-fit,
+                minmax(min(100%, 420px), 1fr)
+              );
+              column-gap: 56px;
+            "
+          >
+            <article class="item">
+              <div class="linha">
+                <h4>Chocolate com morango</h4>
+                <span class="preco">R$ 45 / 56</span>
+              </div>
+              <p>Chocolate ao leite e morangos frescos.</p>
+            </article>
+            <article class="item">
+              <div class="linha">
+                <h4>Romeu e Julieta</h4>
+                <span class="preco">R$ 42 / 52</span>
+              </div>
+              <p>Muçarela e goiabada cremosa.</p>
+            </article>
+            <article class="item">
+              <div class="linha">
+                <h4>Banana com canela</h4>
+                <span class="preco">R$ 40 / 50</span>
+              </div>
+              <p>Banana, leite condensado, açúcar e canela.</p>
+            </article>
+            <article class="item">
+              <div class="linha">
+                <h4>Prestígio</h4>
+                <span class="preco">R$ 45 / 56</span>
+              </div>
+              <p>Chocolate com coco ralado.</p>
+            </article>
+          </div>
+        </section>
+
+        <section id="bebidas" style="padding-top: 72px">
+          <h2
+            style="
+              margin: 0 0 16px;
+              font-family: &quot;Alfa Slab One&quot;, serif;
+              font-weight: 400;
+              font-size: 42px;
+            "
+          >
+            Bebidas
+          </h2>
+          <div
+            style="
+              display: grid;
+              grid-template-columns: repeat(
+                auto-fit,
+                minmax(min(100%, 420px), 1fr)
+              );
+              column-gap: 56px;
+            "
+          >
+            <article class="item">
+              <div class="linha">
+                <h4>Refrigerante 2 L</h4>
+                <span class="preco">R$ 14</span>
+              </div>
+            </article>
+            <article class="item">
+              <div class="linha">
+                <h4>Refrigerante lata</h4>
+                <span class="preco">R$ 6</span>
+              </div>
+            </article>
+            <article class="item">
+              <div class="linha">
+                <h4>Suco natural 500 ml</h4>
+                <span class="preco">R$ 10</span>
+              </div>
+            </article>
+            <article class="item">
+              <div class="linha">
+                <h4>Água 500 ml</h4>
+                <span class="preco">R$ 4</span>
+              </div>
+            </article>
+          </div>
+          <p style="margin: 20px 0 0; font-size: 14px; color: #5c4f46">
+            Preços ilustrativos.
+          </p>
+        </section>
+
+        <section
+          id="contato"
+          style="
+            margin: 72px 0;
+            background: #1f4d2b;
+            color: #fffaf3;
+            border-radius: 24px;
+            padding: 48px 32px;
+            display: flex;
+            flex-direction: column;
+            gap: 28px;
+          "
+        >
+          <h2
+            style="
+              margin: 0;
+              font-family: &quot;Alfa Slab One&quot;, serif;
+              font-weight: 400;
+              font-size: 42px;
+            "
+          >
+            Bateu a fome? Peça a sua.
+          </h2>
+          <div
+            style="
+              display: grid;
+              grid-template-columns: repeat(
+                auto-fit,
+                minmax(min(100%, 240px), 1fr)
+              );
+              gap: 24px;
+              font-size: 17px;
+              line-height: 1.6;
+            "
+          >
+            <div><strong>WhatsApp</strong><br />[]</div>
+            <div>
+              <strong>Horário</strong><br />[Sexta-feira | Domingo E 18:30 as
+              23h]
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer
+        style="
+          background: #221a15;
+          color: #fffaf3;
+          text-align: center;
+          padding: 28px 24px;
+          font-size: 15px;
+        "
+      >
+        Silva's Pizza · Feita com carinho
+      </footer>
+    </div>
+  </body>
+</html>
